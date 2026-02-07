@@ -346,7 +346,7 @@
       currentConnection = end;
       const percent = Math.round((currentConnection / allConnections.length) * 100);
       progress.style.width = percent + '%';
-      progressText.textContent = `Dibujando... ${currentConnection} / ${allConnections.length}`;
+      progressText.textContent = `Ya se esta haciendo, osa impaziente  ${currentConnection} / ${allConnections.length}`;
       
       if (currentConnection < allConnections.length) {
         animationId = requestAnimationFrame(animate);
